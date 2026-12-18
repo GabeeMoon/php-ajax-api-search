@@ -1,4 +1,4 @@
-# Projeto de teste 02: PHP + Ajax consumindo API
+# Busca dinâmica de produtos com PHP e Ajax
 
 Busca dinâmica de produtos: o backend PHP serve uma API JSON e o
 front-end em JavaScript consome essa API via Ajax, atualizando a tela
