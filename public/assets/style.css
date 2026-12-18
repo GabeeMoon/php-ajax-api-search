@@ -1,0 +1,9 @@
+body { font-family: system-ui, sans-serif; margin: 2rem auto; max-width: 720px; padding: 0 1rem; background: #0b1220; color: #e5edf7; }
+.sub { color: #93a7c4; }
+form { display: flex; gap: .5rem; margin: 1rem 0; }
+input, select { padding: .6rem .8rem; border-radius: .5rem; border: 1px solid #2b3d5c; background: #111c30; color: inherit; }
+input { flex: 1; }
+#status { color: #93a7c4; min-height: 1.2em; }
+ul { list-style: none; padding: 0; display: grid; gap: .5rem; }
+li { background: #111c30; border: 1px solid #2b3d5c; border-radius: .5rem; padding: .8rem 1rem; display: flex; justify-content: space-between; gap: 1rem; }
+li span { color: #93a7c4; white-space: nowrap; }
